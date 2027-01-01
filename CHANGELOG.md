@@ -2,6 +2,11 @@
 
 All notable changes to this project are documented here.
 
+## 2027.01.0 - 2027-01-01
+
+- Periodic re-release, no content changes
+
+
 ## 2026.12.0 - 2026-12-28
 
 ### Miscellaneous
